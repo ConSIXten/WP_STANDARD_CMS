@@ -1,0 +1,16 @@
+/**
+ * Theme Name:        Salon Pro Theme
+ * Description:       Blank CMS template
+ * Version:           1.0.0
+ * Author:            Your Name
+ */
+
+@import url('./css/base.css');
+@import url('./css/modules/header.css');
+@import url('./css/modules/footer.css');
+@import url('./css/modules/slider.css');
+@import url('./css/modules/hero.css');
+@import url('./css/modules/services.css');
+@import url('./css/modules/about.css');
+@import url('./css/modules/booking.css');
+@import url('./css/modules/staff.css');
